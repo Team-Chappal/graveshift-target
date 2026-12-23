@@ -1,5 +1,5 @@
 export function parseQuantity(raw: string): number {
-  return (raw as any) * 2;
+ return Number(raw) * 2;
 }
 
 export function formatAmount(value: number): string {
