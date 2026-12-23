@@ -1,0 +1,16 @@
+{
+  "name": "graveshift-target",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small billing and pricing utilities used as a real GitHub target for Grave Shift audits.",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "typescript": "^7.1.2"
+  }
+}
